@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENDCODE — Desenvolvimento Web, Automações e IA</title>
+  <meta name="description" content="ENDCODE: transformamos ideias em soluções digitais de alta conversão. Sites premium, automações e agentes de IA." />
+  <link rel="icon" type="image/png" href="./images/icone-ec.png?v=2" />
+  <link rel="shortcut icon" type="image/png" href="./images/icone-ec.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <!-- NAVBAR -->
+  <header id="navbar">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo">
+        <img src="./images/logo-dark.jpeg" alt="ENDCODE" class="logo-img logo-dark" />
+        <img src="./images/logo-light.jpeg" alt="ENDCODE" class="logo-img logo-light" />
+        <span class="logo-text">ENDCODE <span class="mono accent">&lt;/&gt;</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#pacotes">Pacotes</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn-icon" aria-label="Alternar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#pacotes" class="btn btn-hero btn-sm hide-mobile">Começar projeto</a>
+        <button id="menu-toggle" class="btn-icon show-mobile" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#pacotes">Pacotes</a>
+      <a href="#contato">Contato</a>
+      <a href="#pacotes" class="btn btn-hero">Começar projeto</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div data-us-project="ErFcQSmmNTwsZdsSzTaO" class="unicorn-bg"></div>
+    <div class="container hero-inner">
+      <div class="badge animate-in" style="--d:0s">
+        <span class="dot"></span> Web · Automações · Inteligência Artificial
+      </div>
+      <h1 class="animate-in" style="--d:.1s">
+        Transformando ideias em <span class="gradient-text">soluções digitais</span> de alta conversão
+      </h1>
+      <p class="lead animate-in" style="--d:.2s">
+        Desenvolvimento web, automações e inteligência artificial — sites premium feitos para vender.
+      </p>
+      <div class="cta-row animate-in" style="--d:.3s">
+        <a href="#pacotes" class="btn btn-hero btn-xl">Começar projeto →</a>
+        <a href="#projetos" class="btn btn-glass btn-xl">Ver projetos</a>
+      </div>
+      <div class="hero-stats animate-in" style="--d:.4s">
+        <div><b>+3</b><span>Projetos vendidos</span></div>
+        <div><b>100%</b><span>Satisfação</span></div>
+        <div><b>2025</b><span>Desde Julho</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH MARQUEE -->
+  <section class="marquee-section">
+    <div class="marquee-track" id="techMarquee"></div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="container section">
+    <div class="grid-2">
+      <div class="reveal">
+        <span class="eyebrow">Sobre nós</span>
+        <h2>Pequena equipe, <span class="gradient-text">grandes resultados</span></h2>
+      </div>
+      <div class="reveal text-muted prose">
+        <p>Nascemos em <b>Julho de 2025</b> com uma missão clara: entregar soluções digitais que combinam design premium, performance real e foco obsessivo em conversão.</p>
+        <p>Somos uma equipe enxuta — e isso é nossa vantagem. Cada projeto recebe atenção dedicada e evolução baseada em métricas reais.</p>
+        <p>Acreditamos que <b>design + performance + tecnologia</b> é a fórmula para sites que geram lucro.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="container section">
+    <div class="section-head reveal">
+      <span class="eyebrow">Áreas de atuação</span>
+      <h2>O que <span class="gradient-text">fazemos</span></h2>
+    </div>
+    <div class="grid-4" id="servicesGrid"></div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos" class="container section">
+    <div class="head-row reveal">
+      <div>
+        <span class="eyebrow">Portfólio</span>
+        <h2>Projetos <span class="gradient-text">selecionados</span></h2>
+      </div>
+      <p class="text-muted">+3 projetos vendidos atualmente</p>
+    </div>
+    <div class="grid-3" id="projectsGrid"></div>
+  </section>
+
+  <!-- FEEDBACKS -->
+  <section class="container section">
+    <div class="section-head reveal">
+      <span class="eyebrow">Depoimentos</span>
+      <h2>Quem confia, <span class="gradient-text">recomenda</span></h2>
+    </div>
+    <div class="grid-3" id="feedbacksGrid"></div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pacotes" class="container section">
+    <div class="section-head reveal">
+      <span class="eyebrow">Pacotes</span>
+      <h2>Escolha o seu <span class="gradient-text">plano</span></h2>
+      <p class="text-muted">Clique no pacote desejado e fale com a gente no WhatsApp.</p>
+    </div>
+    <div class="grid-4" id="pricingGrid"></div>
+  </section>
+
+  <!-- TOOLS MARQUEE -->
+  <section class="marquee-section tools">
+    <div class="container center"><span class="eyebrow muted">Ferramentas que usamos</span></div>
+    <div class="marquee-track slow" id="toolsMarquee"></div>
+  </section>
+
+  <!-- WHY -->
+  <section class="container section">
+    <div class="section-head reveal">
+      <span class="eyebrow">Por que ENDCODE</span>
+      <h2>Sites que <span class="gradient-text">geram lucro</span>, não apenas impressionam</h2>
+    </div>
+    <div class="grid-4" id="whyGrid"></div>
+  </section>
+
+  <!-- SPONSORS -->
+  <section class="container section-sm">
+    <div class="reveal center mb"><span class="eyebrow muted">Parceiros & integrações</span></div>
+    <div class="sponsors reveal" id="sponsorsGrid"></div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contato" class="container section">
+    <div class="cta-card reveal">
+      <h2>Pronto para <span class="gradient-text">decolar</span>?</h2>
+      <p class="text-muted">Vamos conversar sobre o seu projeto. Resposta em poucas horas.</p>
+      <div class="cta-row">
+        <a href="#" id="ctaWhats" class="btn btn-hero btn-xl" target="_blank" rel="noreferrer">💬 Falar no WhatsApp</a>
+        <div class="social">
+          <a href="https://www.instagram.com/endcode.solutions/" target="_blank" rel="noreferrer" class="btn-icon glass" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/endcode-solutions-830018405/" target="_blank" rel="noreferrer" class="btn-icon glass" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-row">
+      <div>© <span id="year"></span> ENDCODE — Todos os direitos reservados.</div>
+      <div class="mono small">Feito por matheus </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v1.4.25/dist/unicornStudio.umd.js" defer></script>
+  <script src="script.js" defer></script>
+  <script type="module">
+    import Chatbox from 'https://cdn.jsdelivr.net/npm/@chatvolt/embeds@latest/dist/chatbox/index.js';
+
+    await Chatbox.initBubble({
+      agentId: 'cmjyelsbi0d6syp22m92gzmt4',
+    });
+  </script>
+</body>
+</html>
